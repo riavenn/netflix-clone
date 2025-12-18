@@ -1,0 +1,59 @@
+.title {
+  color: var(--color-tertiary);
+  margin-top: 0;
+  margin-bottom: 0;
+  padding: 25px 75px;
+}
+
+.cards {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin: 0 75px;
+}
+
+.cardWrapper {
+  position: relative;
+  width: 200px;
+  height: 300px;
+  cursor: pointer;
+  transition: 0.5s ease all;
+}
+
+.cardWrapper:hover {
+  transform: scale(1.05);
+  transition: 0.5s ease all;
+}
+
+.card {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 6px;
+}
+
+.card img {
+  object-fit: cover;
+  height: 100%;
+  display: block;
+}
+
+.cardNumber {
+  position: absolute;
+  color: var(--color-tertiary);
+  font-size: 5rem;
+  top: 15%;
+  left: -10%;
+  font-weight: 800;
+  z-index: 10;
+}
+
+.cardOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.25);
+}

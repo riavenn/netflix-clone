@@ -1,0 +1,41 @@
+.container {
+  margin: 50px 75px;
+}
+
+.cards {
+  display: flex;
+  gap: 15px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 350px;
+  height: 250px;
+  padding: 10px 15px;
+  border-radius: 6px;
+  background: linear-gradient(149deg, #192247 0%, #210e17 96.86%);
+}
+
+.title,
+.cardTitle,
+.description,
+.icon {
+  color: var(--color-tertiary);
+}
+
+.cardTitle {
+  font-size: 20px;
+}
+
+.description {
+  font-size: 16px;
+  opacity: 0.7;
+}
+
+.icon {
+  font-size: 48px;
+  display: flex;
+  justify-content: end;
+}

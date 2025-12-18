@@ -1,0 +1,21 @@
+.links {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin: 50px 75px;
+}
+
+.links a {
+  color: var(--color-tertiary);
+  font-size: 14px;
+}
+
+.bottomText {
+  margin: 0 75px;
+  color: var(--color-tertiary);
+  font-size: 14px;
+}
+
+.languageSelector {
+  margin: 0 75px;
+}

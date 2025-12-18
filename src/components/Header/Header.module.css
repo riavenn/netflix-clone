@@ -1,0 +1,30 @@
+.headerContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 100px;
+  position: relative;
+  z-index: 3;
+}
+
+.headerRight {
+  display: flex;
+  gap: 10px;
+}
+
+.image {
+  height: 100%;
+  cursor: pointer;
+}
+
+.headerLoginButton {
+  border: none;
+  background-color: var(--color-primary);
+  color: var(--color-tertiary);
+  padding: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 550;
+  width: 100px;
+}

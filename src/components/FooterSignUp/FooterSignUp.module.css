@@ -1,0 +1,60 @@
+.container {
+  margin: 50px 75px;
+}
+
+.signUpContainer {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  width: 750px;
+  margin: 0 auto;
+}
+
+.signUpContainer p {
+  color: var(--color-tertiary);
+  text-align: center;
+}
+
+.buttonContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.emailInput {
+  flex: 2;
+  background-color: rgba(36, 36, 36, 0.5);
+  border: 1px solid rgba(247, 247, 247, 0.5);
+  border-radius: 4px;
+  color: var(--color-tertiary);
+}
+
+.startButton {
+  border: none;
+  border-radius: 6px;
+  background-color: var(--color-primary);
+  color: var(--color-tertiary);
+  font-size: 16px;
+  font-weight: 400;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.emailInput,
+.startButton {
+  padding: 15px;
+}
+
+.icon {
+  display: flex;
+  align-items: center;
+  font-size: 20px;
+}
+
+.bottomSignUp p {
+  color: var(--color-tertiary);
+  margin-top: 30px;
+}

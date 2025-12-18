@@ -1,0 +1,147 @@
+.container {
+}
+
+.mainContent {
+  background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)),
+    url("https://cdn.mos.cms.futurecdn.net/rDJegQJaCyGaYysj2g5XWY.jpg");
+  background-size: cover;
+  padding-bottom: 75px;
+}
+
+.header {
+  padding: 25px 100px;
+}
+
+.image {
+  height: 100%;
+}
+
+.loginForm {
+  display: flex;
+  flex-direction: column;
+  padding: 25px 60px;
+  gap: 15px;
+  background-color: rgba(0, 0, 0, 0.5);
+  width: 350px;
+  height: 650px;
+  margin: auto;
+  border-radius: 4px;
+}
+
+.formTitle {
+  color: var(--color-tertiary);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 15px;
+}
+
+.email,
+.password {
+  padding: 15px;
+  background-color: rgba(36, 36, 36, 0.5);
+  border: 1px solid rgba(247, 247, 247, 0.5);
+  border-radius: 4px;
+  color: var(--color-tertiary);
+  font-size: 16px;
+}
+
+.loginButton,
+.loginButton2 {
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  background-color: var(--color-primary);
+  color: var(--color-tertiary);
+  font-size: 16px;
+  font-weight: 400;
+  cursor: pointer;
+  width: 100%;
+}
+
+.dividerText {
+  color: var(--color-tertiary);
+  opacity: 0.7;
+  text-align: center;
+}
+
+.loginButton2 {
+  background-color: #423f3f;
+}
+
+.forgetPassword {
+  color: var(--color-tertiary);
+  text-decoration: underline;
+  text-align: center;
+}
+
+.checkboxContainer {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  gap: 5px;
+}
+
+.checkbox {
+  width: 1rem;
+  height: 1rem;
+  accent-color: var(--color-primary);
+}
+
+.checkboxText,
+.joinAndSignUpText {
+  color: var(--color-tertiary);
+}
+
+.joinAndSignUpText {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.captchaText {
+  color: var(--color-tertiary);
+  opacity: 0.7;
+  font-size: 14px;
+}
+
+.captchaText2 {
+  color: rgb(68, 142, 244);
+  text-decoration: underline;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.footer {
+  background-color: rgb(22, 22, 22);
+  padding: 50px 100px;
+  font-size: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.footerText {
+  color: var(--color-tertiary);
+  margin: 25px 75px;
+  opacity: 0.7;
+}
+
+.links {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin: 0 75px;
+}
+
+.links a {
+  color: var(--color-tertiary);
+  opacity: 0.7;
+  font-size: 14px;
+}
+
+.languageSelector {
+  margin: 0 75px;
+}

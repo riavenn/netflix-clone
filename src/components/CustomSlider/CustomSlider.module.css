@@ -1,0 +1,73 @@
+.sliderContainer {
+  position: relative;
+  width: 100%;
+}
+
+.slider {
+  overflow: hidden;
+}
+
+.sliderTrack {
+  display: flex;
+  overflow-x: scroll;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.sliderTrack::-webkit-scrollbar {
+  display: none;
+}
+
+.slide {
+  flex: 0 0 calc(100% / 6);
+  scroll-snap-align: start;
+  padding: 0 5px;
+  box-sizing: border-box;
+}
+
+.image {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.sliderButton {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 1;
+  background-color: transparent;
+  color: var(--color-primary);
+  border: none;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 25px;
+}
+
+.sliderButton.left {
+  left: -40px;
+}
+
+.sliderButton.right {
+  right: -40px;
+}
+
+@media (max-width: 1024px) {
+  .slide {
+    flex-basis: calc(100% / 3);
+  }
+}
+
+@media (max-width: 600px) {
+  .slide {
+    flex-basis: calc(100% / 1);
+  }
+}
